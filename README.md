@@ -1,6 +1,6 @@
 # Olá, eu sou o Everton Correia 
 
-Profissional de TI com atuação como freelancer em sistemas e suporte de computadores, em transição para o desenvolvimento de software full stack. Tenho mais de 10 anos de experiência como comprador no setor de engenharia civil e estudo cloud, dados e inteligência artificial.
+Profissional de TI com atuação como freelancer em sistemas e suporte de computadores, em transição para o desenvolvimento full stack (sistemas, sites e aplicativos). Tenho mais de 10 anos de experiência como comprador no setor de engenharia civil e estudo cloud, dados e inteligência artificial.
 
 ## Formação
 
