@@ -1,6 +1,6 @@
 # Olá, eu sou o Everton Correia 
 
-Profissional de TI com atuação como freelancer em sistemas e suporte de computadores, em transição para o desenvolvimento full stack (sistemas, sites e aplicativos). Sou bacharel em Administração, tenho formação em nuvem, dados e inteligência artificial e curso Bacharelado em Tecnologia da Informação na Univesp. Também trago mais de 10 anos de experiência como comprador no setor de engenharia civil.
+Profissional de TI com atuação como freelancer em sistemas e suporte de computadores, desenvolvimento full stack (sistemas, sites e aplicativos). Sou bacharel em Administração, tenho formação em nuvem, dados e inteligência artificial e curso Bacharelado em Tecnologia da Informação na Univesp. Também trago mais de 10 anos de experiência como comprador no setor de engenharia civil.
 
 ## Formação
 
